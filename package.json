@@ -1,0 +1,19 @@
+{
+  "name": "telegram-miniapp-starter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "preact": "^10.11.3",
+    "preact-hooks": "^10.11.3"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.1.0",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.1"
+  }
+}
